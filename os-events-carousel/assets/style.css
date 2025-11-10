@@ -1,0 +1,112 @@
+/* Wrapper til hele karousellen */
+.os-events-carousel {
+    background: pink !important;
+    border: 5px solid red !important;
+}
+.os-events-carousel {
+    position: relative;
+    max-width: 900px;
+    margin: 60px auto 40px auto;
+    overflow: hidden;
+    background: #F5F0E6; /* beige tone som i dit site */
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    padding: 30px 40px;
+    text-align: left;
+}
+
+/* Titel */
+.os-events-title {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    color: #3B2F2F; /* mørk brun */
+}
+
+/* Selve sporet med slides */
+.os-events-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+/* En slide */
+.os-event-slide {
+    min-width: 100%;
+    box-sizing: border-box;
+    animation: osFadeUp 0.6s ease both;
+}
+
+.os-event-slide h3 {
+    font-size: 1.3rem;
+    margin-bottom: 6px;
+    color: #3B2F2F;
+}
+
+.os-event-date {
+    font-weight: 600;
+    color: #9E6B41; /* karamelfarve */
+    margin-bottom: 6px;
+}
+
+.os-event-desc {
+    margin: 0;
+    line-height: 1.5;
+    color: #44352D;
+}
+
+/* Navigationsknapper */
+.os-event-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: rgba(62, 46, 35, 0.9);
+    color: #FDF8F0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.os-event-prev {
+    left: 12px;
+}
+
+.os-event-next {
+    right: 12px;
+}
+
+.os-event-nav:hover {
+    background: #9E6B41;
+}
+
+/* Simpel fade-up animation til eksamenskravet */
+@keyframes osFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobiltilpasning */
+@media (max-width: 768px) {
+    .os-events-carousel {
+        padding: 20px;
+    }
+
+    .os-events-title {
+        font-size: 1.4rem;
+    }
+
+    .os-event-slide h3 {
+        font-size: 1.2rem;
+    }
+}
